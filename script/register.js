@@ -1,0 +1,50 @@
+var re_form = document.getElementById("re_form")
+re_form.addEventListener("submit", function(e) {
+    e.preventDefault()
+
+    var username = document.getElementById("txt_name").value;
+    var email = document.getElementById("txt_email").value;
+    var crPass = document.getElementById("txt_Crpassword").value;
+    var cPass = document.getElementById("txt_cpassword").value;
+    var check = document.getElementById("check_box")
+
+    if (username === "" || email === "" || crPass === "" || cPass === "" || !check.checked) {
+        alert("Missing information")
+        return
+    }
+    if (crPass.length < 6) {
+        alert("Password must be atleast 6 characters");
+        return;
+    }
+    if (crPass !== cPass) {
+        alert("Password doesn't match, try again")
+        return
+    }
+    var users = localStorage.getItem("users")
+    var new_users = {
+        Username: username,
+        Email: email,
+        Password: cPass
+    }
+    if (users == null) {
+        localStorage.setItem("users", JSON.stringify([new_users]))
+    } else {
+        var arr_users = JSON.parse(users)
+        var is_in = false
+        arr_users.forEach(user => {
+            if (user.Email === email) {
+                is_in = true;
+            }
+        });
+
+        if (is_in) {
+            alert("Tài khoản đã tồn tại");
+            return;
+        }
+
+        arr_users.push(new_users);
+        localStorage.setItem('users', JSON.stringify(arr_users));
+    }
+    alert("Tài khoản " + email + " đã được đăng ký thành công");
+    window.location.href = "./log_in.html";
+})

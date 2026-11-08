@@ -1,0 +1,133 @@
+/* ========================================
+   FONT
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F5F1E8;
+    color: #49443D;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Playfair Display', serif;
+    color: #211E1A;
+}
+
+.navbar {
+    background-color: #FFFFFF;
+    min-height: 82px;
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(33, 30, 26, 0.04);
+}
+
+.navbar-brand {
+    padding: 5px 0;
+    transition: 0.3s ease;
+}
+
+.navbar-brand img {
+    width: 120px;
+    height: auto;
+}
+
+.navbar-brand:hover {
+    transform: translateY(-2px);
+}
+
+.navbar-nav {
+    gap: 12px;
+}
+
+.navbar .nav-link {
+    color: #211E1A;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 16px !important;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-link i {
+    margin-right: 5px;
+}
+
+.navbar .nav-link:hover {
+    color: #782E35;
+    background-color: #F5F1E8;
+}
+
+.navbar .nav-link[aria-current="page"] {
+    color: #782E35;
+}
+
+.navbar-toggler {
+    border: 1px solid #E7E0D4;
+    box-shadow: none !important;
+}
+
+button {
+    background-color: #782E35;
+    color: #FFFFFF;
+}
+
+
+/* 
+button:hover {
+    background-color: #572128;
+} */
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E7E0D4;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(33, 30, 26, 0.07);
+}
+
+footer.bg-black {
+    background-color: #211E1A !important;
+    padding: 35px 0 !important;
+    margin-top: 0 !important;
+}
+
+.container_footer {
+    color: #FFFFFF;
+}
+
+.container_footer p {
+    color: #D5CEC2;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.container_footer a {
+    color: #D9AE91;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.container_footer a:hover {
+    color: #FFFFFF;
+}

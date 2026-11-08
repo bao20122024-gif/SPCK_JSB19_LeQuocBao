@@ -1,0 +1,39 @@
+h2 {
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+.form-control {
+    height: 50px;
+    border-radius: 10px;
+}
+
+textarea.form-control {
+    height: auto;
+    resize: none;
+}
+
+.button_ {
+    display: flex;
+    justify-content: center;
+}
+
+.button_ a {
+    background-color: #3399ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.button_ a:hover {
+    background-color: #66ccff;
+    transform: scale(1.05);
+}
+
+.form-control:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 .2rem rgba(59, 130, 246, .2);
+}

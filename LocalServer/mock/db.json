@@ -1,0 +1,154 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Mắt Biếc",
+      "price": 85000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Tình cảm",
+      "description": "Câu chuyện tình cảm trong sáng, đầy tiếc nuối về Ngạn và Hà Lan, gắn liền với những ký ức tuổi thơ.",
+      "img": "https://placehold.co/300x400?text=Mat+Biec"
+    },
+    {
+      "id": "2",
+      "name": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
+      "price": 120000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học thiếu nhi",
+      "description": "Câu chuyện về tuổi thơ, tình anh em, tình bạn và cuộc sống bình dị ở một làng quê Việt Nam.",
+      "img": "https://placehold.co/300x400?text=Hoa+Vang+Tren+Co+Xanh"
+    },
+    {
+      "id": "3",
+      "name": "Cho Tôi Xin Một Vé Đi Tuổi Thơ",
+      "price": 90000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học",
+      "description": "Hành trình nhìn lại tuổi thơ với những trò nghịch ngợm, suy nghĩ ngây ngô và kỷ niệm đáng nhớ.",
+      "img": "https://placehold.co/300x400?text=Ve+Di+Tuoi+Tho"
+    },
+    {
+      "id": "4",
+      "name": "Cô Gái Đến Từ Hôm Qua",
+      "price": 85000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Tình cảm học đường",
+      "description": "Câu chuyện đan xen giữa tình bạn, tình yêu tuổi học trò và những ký ức đáng nhớ.",
+      "img": "https://placehold.co/300x400?text=Co+Gai+Den+Tu+Hom+Qua"
+    },
+    {
+      "id": "5",
+      "name": "Hạ Đỏ",
+      "price": 75000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Tình cảm",
+      "description": "Câu chuyện về những rung động đầu đời, tình bạn và những kỷ niệm mùa hè của tuổi trẻ.",
+      "img": "https://placehold.co/300x400?text=Ha+Do"
+    },
+    {
+      "id": "6",
+      "name": "Ngồi Khóc Trên Cây",
+      "price": 95000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Tình cảm",
+      "description": "Một câu chuyện nhẹ nhàng về tình yêu, thiên nhiên và những cảm xúc trong trẻo của tuổi trẻ.",
+      "img": "https://placehold.co/300x400?text=Ngoi+Khoc+Tren+Cay"
+    },
+    {
+      "id": "7",
+      "name": "Làm Bạn Với Bầu Trời",
+      "price": 110000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học thiếu nhi",
+      "description": "Câu chuyện cảm động về cậu bé Tèo, tình bạn và cách nhìn cuộc sống bằng sự lạc quan.",
+      "img": "https://placehold.co/300x400?text=Lam+Ban+Voi+Bau+Troi"
+    },
+    {
+      "id": "8",
+      "name": "Bảy Bước Tới Mùa Hè",
+      "price": 95000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học tuổi mới lớn",
+      "description": "Câu chuyện về tình bạn, tình cảm tuổi học trò và những kỷ niệm mùa hè đáng nhớ.",
+      "img": "https://placehold.co/300x400?text=Bay+Buoc+Toi+Mua+He"
+    },
+    {
+      "id": "9",
+      "name": "Cây Chuối Non Đi Giày Xanh",
+      "price": 120000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học",
+      "description": "Tác phẩm kể về tuổi thơ, tình bạn và những rung động đầu đời tại một vùng quê.",
+      "img": "https://placehold.co/300x400?text=Cay+Chuoi+Non"
+    },
+    {
+      "id": "10",
+      "name": "Con Chó Nhỏ Mang Giỏ Hoa Hồng",
+      "price": 95000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học thiếu nhi",
+      "description": "Những câu chuyện thú vị về cuộc sống và tình bạn giữa những chú chó trong một gia đình.",
+      "img": "https://placehold.co/300x400?text=Con+Cho+Nho"
+    },
+    {
+      "id": "11",
+      "name": "Đảo Mộng Mơ",
+      "price": 85000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Phiêu lưu",
+      "description": "Câu chuyện về trí tưởng tượng phong phú và những cuộc phiêu lưu thú vị của trẻ em.",
+      "img": "https://placehold.co/300x400?text=Dao+Mong+Mo"
+    },
+    {
+      "id": "12",
+      "name": "Chúc Một Ngày Tốt Lành",
+      "price": 100000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học thiếu nhi",
+      "description": "Câu chuyện hài hước, đáng yêu về những con vật và cuộc sống bình dị ở làng quê.",
+      "img": "https://placehold.co/300x400?text=Chuc+Mot+Ngay+Tot+Lanh"
+    },
+    {
+      "id": "13",
+      "name": "Tôi Là Bêtô",
+      "price": 90000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Văn học thiếu nhi",
+      "description": "Câu chuyện được kể qua góc nhìn của chú chó Bêtô với nhiều tình huống vui nhộn và ý nghĩa.",
+      "img": "https://placehold.co/300x400?text=Toi+La+Beto"
+    },
+    {
+      "id": "14",
+      "name": "Ngày Xưa Có Một Chuyện Tình",
+      "price": 130000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Tình cảm",
+      "description": "Câu chuyện về tình bạn, tình yêu và những lựa chọn trong cuộc sống của những người trẻ.",
+      "img": "https://placehold.co/300x400?text=Ngay+Xua+Co+Mot+Chuyen+Tinh"
+    },
+    {
+      "id": "15",
+      "name": "Kính Vạn Hoa",
+      "price": 150000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Truyện dài thiếu nhi",
+      "description": "Bộ truyện kể về những cuộc phiêu lưu, tình bạn và các tình huống hài hước của Quý ròm, Tiểu Long và Hạnh.",
+      "img": "https://placehold.co/300x400?text=Kinh+Van+Hoa"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Nguyen Van A",
+      "email": "a@gmail.com"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": "1",
+      "productId": "1",
+      "quantity": 2
+    }
+  ]
+}

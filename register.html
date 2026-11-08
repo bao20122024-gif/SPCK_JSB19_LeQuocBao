@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSTR- Register</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style/general.css">
+    <link rel="stylesheet" href="./style/register.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script src="./script/register.js" defer></script>
+    <script src="./script/auth.js" defer></script>
+
+    <script src="https://kit.fontawesome.com/b47a1c1ea4.js" crossorigin="anonymous">
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sedgwick+Ave&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container">
+            <a class="navbar-brand rounded-pill" href="./index.html">
+                <img src="./img/logo.png" alt="gstr" width="120" height="auto">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./shop.html">Books</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="a_l_link" href="./log_in.html">Log in</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="register" class="py-5">
+        <div class="container_form">
+            <form id="re_form">
+                <h1>Sign up</h1>
+
+                <div class="input-place">
+                    <input type="text" placeholder="Name" id="txt_name">
+                    <i class="fas fa-user"></i>
+                </div>
+
+                <div class="input-place">
+                    <input type="email" placeholder="Email" id="txt_email">
+                    <i class="fas fa-envelope"></i>
+                </div>
+
+                <div class="input-place">
+                    <input type="password" placeholder="Password" id="txt_Crpassword">
+                    <i class="fas fa-lock"></i>
+                </div>
+
+                <div class="input-place">
+                    <input type="password" placeholder="Confirm password" id="txt_cpassword">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+
+                <div class="cookies">
+                    <input type="checkbox" id="check_box">
+                    <label>I agree to the terms and conditions</label>
+                </div>
+
+                <button type="submit" class="btn_sign_up">Sign up</button>
+
+                <div class="login">
+                    <p>Already have an account? <a href="./log_in.html">Sign in</a></p>
+                </div>
+            </form>
+
+
+        </div>
+    </section>
+
+
+    <footer class="text-center py-3 bg-black">
+        <div class="container_footer" style="color:white">
+            <p>&copy; 2026 GSTR.com</p>
+            <p>Contact at:</p>
+            <p>
+                <a href="bao20122024@gmail.com">Gmail</a>
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>
