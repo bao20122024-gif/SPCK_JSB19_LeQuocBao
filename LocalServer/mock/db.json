@@ -2,138 +2,223 @@
   "products": [
     {
       "id": "1",
-      "name": "Mắt Biếc",
-      "price": 85000,
+      "name": "Cho Tôi Xin Một Vé Đi Tuổi Thơ",
+      "price": 90000,
       "author": "Nguyễn Nhật Ánh",
-      "category": "Tình cảm",
-      "description": "Câu chuyện tình cảm trong sáng, đầy tiếc nuối về Ngạn và Hà Lan, gắn liền với những ký ức tuổi thơ.",
-      "img": "https://placehold.co/300x400?text=Mat+Biec"
+      "category": "Children's Literature",
+      "publisher": "NXB Trẻ",
+      "description": "Một chuyến hành trình trở về tuổi thơ qua những suy nghĩ ngây ngô, trò nghịch ngợm và những câu chuyện đáng nhớ của trẻ nhỏ. Tác phẩm gợi lại những kỷ niệm hồn nhiên, tình bạn trong sáng và cách nhìn thế giới đầy sáng tạo của tuổi thơ.",
+      "img": "img_1.jpg",
+      "imgDetailed": "pic_1.jpg"
     },
     {
       "id": "2",
       "name": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
       "price": 120000,
       "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học thiếu nhi",
-      "description": "Câu chuyện về tuổi thơ, tình anh em, tình bạn và cuộc sống bình dị ở một làng quê Việt Nam.",
-      "img": "https://placehold.co/300x400?text=Hoa+Vang+Tren+Co+Xanh"
+      "category": "Children's Literature",
+      "publisher": "NXB Trẻ",
+      "description": "Câu chuyện kể về tuổi thơ của hai anh em Thiều và Tường tại một vùng quê bình dị. Tác phẩm khắc họa tình anh em, tình bạn, những trò chơi tuổi nhỏ và các bài học về lòng nhân ái, sự sẻ chia.",
+      "img": "img_2.jpg",
+      "imgDetailed": "pic_2.jpg"
     },
     {
       "id": "3",
-      "name": "Cho Tôi Xin Một Vé Đi Tuổi Thơ",
-      "price": 90000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học",
-      "description": "Hành trình nhìn lại tuổi thơ với những trò nghịch ngợm, suy nghĩ ngây ngô và kỷ niệm đáng nhớ.",
-      "img": "https://placehold.co/300x400?text=Ve+Di+Tuoi+Tho"
-    },
-    {
-      "id": "4",
-      "name": "Cô Gái Đến Từ Hôm Qua",
-      "price": 85000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Tình cảm học đường",
-      "description": "Câu chuyện đan xen giữa tình bạn, tình yêu tuổi học trò và những ký ức đáng nhớ.",
-      "img": "https://placehold.co/300x400?text=Co+Gai+Den+Tu+Hom+Qua"
-    },
-    {
-      "id": "5",
-      "name": "Hạ Đỏ",
-      "price": 75000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Tình cảm",
-      "description": "Câu chuyện về những rung động đầu đời, tình bạn và những kỷ niệm mùa hè của tuổi trẻ.",
-      "img": "https://placehold.co/300x400?text=Ha+Do"
-    },
-    {
-      "id": "6",
-      "name": "Ngồi Khóc Trên Cây",
-      "price": 95000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Tình cảm",
-      "description": "Một câu chuyện nhẹ nhàng về tình yêu, thiên nhiên và những cảm xúc trong trẻo của tuổi trẻ.",
-      "img": "https://placehold.co/300x400?text=Ngoi+Khoc+Tren+Cay"
-    },
-    {
-      "id": "7",
       "name": "Làm Bạn Với Bầu Trời",
       "price": 110000,
       "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học thiếu nhi",
-      "description": "Câu chuyện cảm động về cậu bé Tèo, tình bạn và cách nhìn cuộc sống bằng sự lạc quan.",
-      "img": "https://placehold.co/300x400?text=Lam+Ban+Voi+Bau+Troi"
+      "category": "Children's Literature",
+      "publisher": "NXB Trẻ",
+      "description": "Câu chuyện cảm động về cậu bé Tèo với cách nhìn cuộc sống lạc quan và tâm hồn trong sáng. Cuốn sách truyền tải thông điệp về tình bạn, lòng tốt và niềm tin vào những điều tích cực trong cuộc sống.",
+      "img": "img_3.jpg",
+      "imgDetailed": "pic_3.jpg"
     },
     {
-      "id": "8",
-      "name": "Bảy Bước Tới Mùa Hè",
-      "price": 95000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học tuổi mới lớn",
-      "description": "Câu chuyện về tình bạn, tình cảm tuổi học trò và những kỷ niệm mùa hè đáng nhớ.",
-      "img": "https://placehold.co/300x400?text=Bay+Buoc+Toi+Mua+He"
-    },
-    {
-      "id": "9",
-      "name": "Cây Chuối Non Đi Giày Xanh",
-      "price": 120000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học",
-      "description": "Tác phẩm kể về tuổi thơ, tình bạn và những rung động đầu đời tại một vùng quê.",
-      "img": "https://placehold.co/300x400?text=Cay+Chuoi+Non"
-    },
-    {
-      "id": "10",
-      "name": "Con Chó Nhỏ Mang Giỏ Hoa Hồng",
-      "price": 95000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học thiếu nhi",
-      "description": "Những câu chuyện thú vị về cuộc sống và tình bạn giữa những chú chó trong một gia đình.",
-      "img": "https://placehold.co/300x400?text=Con+Cho+Nho"
-    },
-    {
-      "id": "11",
-      "name": "Đảo Mộng Mơ",
-      "price": 85000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Phiêu lưu",
-      "description": "Câu chuyện về trí tưởng tượng phong phú và những cuộc phiêu lưu thú vị của trẻ em.",
-      "img": "https://placehold.co/300x400?text=Dao+Mong+Mo"
-    },
-    {
-      "id": "12",
-      "name": "Chúc Một Ngày Tốt Lành",
-      "price": 100000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học thiếu nhi",
-      "description": "Câu chuyện hài hước, đáng yêu về những con vật và cuộc sống bình dị ở làng quê.",
-      "img": "https://placehold.co/300x400?text=Chuc+Mot+Ngay+Tot+Lanh"
-    },
-    {
-      "id": "13",
-      "name": "Tôi Là Bêtô",
-      "price": 90000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Văn học thiếu nhi",
-      "description": "Câu chuyện được kể qua góc nhìn của chú chó Bêtô với nhiều tình huống vui nhộn và ý nghĩa.",
-      "img": "https://placehold.co/300x400?text=Toi+La+Beto"
-    },
-    {
-      "id": "14",
-      "name": "Ngày Xưa Có Một Chuyện Tình",
-      "price": 130000,
-      "author": "Nguyễn Nhật Ánh",
-      "category": "Tình cảm",
-      "description": "Câu chuyện về tình bạn, tình yêu và những lựa chọn trong cuộc sống của những người trẻ.",
-      "img": "https://placehold.co/300x400?text=Ngay+Xua+Co+Mot+Chuyen+Tinh"
-    },
-    {
-      "id": "15",
+      "id": "4",
       "name": "Kính Vạn Hoa",
       "price": 150000,
       "author": "Nguyễn Nhật Ánh",
-      "category": "Truyện dài thiếu nhi",
-      "description": "Bộ truyện kể về những cuộc phiêu lưu, tình bạn và các tình huống hài hước của Quý ròm, Tiểu Long và Hạnh.",
-      "img": "https://placehold.co/300x400?text=Kinh+Van+Hoa"
+      "category": "Children's Literature",
+      "publisher": "NXB Kim Đồng",
+      "description": "Bộ truyện dài kể về những cuộc phiêu lưu thú vị của Quý ròm, Tiểu Long và Hạnh. Mỗi câu chuyện đều mang đến những tình huống hài hước, những khám phá mới và bài học ý nghĩa về tình bạn.",
+      "img": "img_4.jpg",
+      "imgDetailed": "pic_4.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Tôi Là Bêtô",
+      "price": 90000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Children's Literature",
+      "publisher": "NXB Trẻ",
+      "description": "Câu chuyện được kể qua góc nhìn của chú chó Bêtô, đưa người đọc khám phá cuộc sống gia đình và thế giới động vật qua những tình huống vui nhộn, đáng yêu và giàu ý nghĩa.",
+      "img": "img_5.jpg",
+      "imgDetailed": "pic_5.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Đảo Mộng Mơ",
+      "price": 85000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Children's Literature",
+      "publisher": "NXB Trẻ",
+      "description": "Một câu chuyện về trí tưởng tượng phong phú của trẻ em, nơi những điều bình thường có thể trở thành những cuộc phiêu lưu kỳ thú. Tác phẩm khuyến khích sự sáng tạo và tinh thần khám phá.",
+      "img": "img_6.jpg",
+      "imgDetailed": "pic_6.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Con Chó Nhỏ Mang Giỏ Hoa Hồng",
+      "price": 95000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Children's Literature",
+      "publisher": "NXB Trẻ",
+      "description": "Những câu chuyện thú vị về cuộc sống của các chú chó trong một gia đình. Tác phẩm mang đến tiếng cười, những tình huống bất ngờ và thông điệp về tình yêu thương động vật.",
+      "img": "img_7.jpg",
+      "imgDetailed": "pic_7.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Chúc Một Ngày Tốt Lành",
+      "price": 100000,
+      "author": "Nguyễn Nhật Ánh",
+      "category": "Children's Literature",
+      "publisher": "NXB Trẻ",
+      "description": "Một câu chuyện hài hước và đáng yêu về thế giới các loài vật tại một vùng quê yên bình. Tác phẩm giúp người đọc cảm nhận vẻ đẹp của tình bạn, sự quan tâm và những niềm vui giản dị.",
+      "img": "img_8.jpg",
+      "imgDetailed": "pic_8.jpg"
+    },
+    {
+      "id": "17",
+      "name": "Nhật Ký Trong Tù",
+      "price": 80000,
+      "author": "Hồ Chí Minh",
+      "category": "Essays",
+      "publisher": "NXB Chính trị Quốc gia Sự thật",
+      "description": "Tập thơ ghi lại những suy ngẫm về cuộc sống, con người và tinh thần lạc quan trong hoàn cảnh khó khăn. Tác phẩm thể hiện phong thái ung dung, ý chí kiên cường và tình yêu thiên nhiên sâu sắc.",
+      "img": "img_17.jpg",
+      "imgDetailed": "pic_17.jpg"
+    },
+    {
+      "id": "18",
+      "name": "Đường Kách Mệnh",
+      "price": 70000,
+      "author": "Nguyễn Ái Quốc",
+      "category": "Essays",
+      "publisher": "NXB Chính trị Quốc gia Sự thật",
+      "description": "Tác phẩm tập hợp những bài giảng và nội dung lý luận về cách mạng, tổ chức và vai trò của con người trong xã hội. Đây là tài liệu có giá trị lịch sử và tư tưởng trong lịch sử Việt Nam.",
+      "img": "img_18.jpg",
+      "imgDetailed": "pic_18.jpg"
+    },
+    {
+      "id": "19",
+      "name": "Đắc Nhân Tâm",
+      "price": 86000,
+      "author": "Dale Carnegie",
+      "category": "Essays",
+      "publisher": "NXB Tổng hợp TP.HCM",
+      "description": "Cuốn sách chia sẻ những nguyên tắc giao tiếp và ứng xử trong cuộc sống. Thông qua các ví dụ gần gũi, tác giả gợi ý cách xây dựng mối quan hệ tốt đẹp, lắng nghe và thấu hiểu người khác.",
+      "img": "img_19.jpg",
+      "imgDetailed": "pic_19.jpg"
+    },
+    {
+      "id": "20",
+      "name": "Nhà Giả Kim",
+      "price": 79000,
+      "author": "Paulo Coelho",
+      "category": "Essays",
+      "publisher": "NXB Hội Nhà Văn",
+      "description": "Một tác phẩm giàu tính triết lý kể về hành trình theo đuổi ước mơ và khám phá bản thân. Câu chuyện khuyến khích người đọc lắng nghe trái tim, kiên trì với mục tiêu và trân trọng hành trình của chính mình.",
+      "img": "img_20.jpg",
+      "imgDetailed": "pic_20.jpg"
+    },
+    {
+      "id": "21",
+      "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
+      "price": 90000,
+      "author": "Rosie Nguyễn",
+      "category": "Essays",
+      "publisher": "NXB Hội Nhà Văn",
+      "description": "Cuốn sách chia sẻ những suy nghĩ về học tập, trải nghiệm và quá trình phát triển bản thân. Tác phẩm khuyến khích người trẻ chủ động khám phá thế giới, trau dồi kiến thức và sống có mục tiêu.",
+      "img": "img_21.jpg",
+      "imgDetailed": "pic_21.jpg"
+    },
+    {
+      "id": "22",
+      "name": "Cà Phê Cùng Tony",
+      "price": 85000,
+      "author": "Tony Buổi Sáng",
+      "category": "Essays",
+      "publisher": "NXB Trẻ",
+      "description": "Tập hợp những câu chuyện và góc nhìn về học tập, công việc, thái độ sống và cách phát triển bản thân. Giọng văn gần gũi, hài hước giúp người đọc có thêm động lực thay đổi những thói quen hằng ngày.",
+      "img": "img_22.jpg",
+      "imgDetailed": "pic_22.jpg"
+    },
+    {
+      "id": "23",
+      "name": "Sapiens: Lược Sử Loài Người",
+      "price": 180000,
+      "author": "Yuval Noah Harari",
+      "category": "Essays",
+      "publisher": "NXB Thế Giới",
+      "description": "Tác phẩm đưa người đọc khám phá lịch sử phát triển của loài người từ thời tiền sử đến xã hội hiện đại. Cuốn sách kết hợp lịch sử, khoa học và góc nhìn xã hội để đặt ra nhiều câu hỏi thú vị về con người và nền văn minh.",
+      "img": "img_23.jpg",
+      "imgDetailed": "pic_23.jpg"
+    },
+    {
+      "id": "24",
+      "name": "Đi Tìm Lẽ Sống",
+      "price": 95000,
+      "author": "Viktor E. Frankl",
+      "category": "Essays",
+      "publisher": "NXB Trẻ",
+      "description": "Tác phẩm chia sẻ những suy ngẫm sâu sắc về ý nghĩa cuộc sống và sức mạnh tinh thần của con người. Qua trải nghiệm cá nhân và góc nhìn tâm lý học, tác giả khuyến khích mỗi người tìm kiếm mục đích sống của riêng mình.",
+      "img": "img_24.jpg",
+      "imgDetailed": "pic_24.jpg"
+    },
+    {
+      "id": "25",
+      "name": "Truyện Kiều",
+      "price": 75000,
+      "author": "Nguyễn Du",
+      "category": "Poetry",
+      "publisher": "NXB Văn Học",
+      "description": "Kiệt tác văn học Việt Nam được viết bằng thể thơ lục bát, kể về cuộc đời và số phận của Thúy Kiều. Tác phẩm thể hiện giá trị nhân đạo sâu sắc, vẻ đẹp ngôn ngữ và nghệ thuật miêu tả tâm lý nhân vật.",
+      "img": "img_25.jpg",
+      "imgDetailed": "pic_25.jpg"
+    },
+    {
+      "id": "26",
+      "name": "Nhật Ký Trong Tù",
+      "price": 80000,
+      "author": "Hồ Chí Minh",
+      "category": "Poetry",
+      "publisher": "NXB Văn Học",
+      "description": "Tập thơ chữ Hán gồm những bài thơ giàu giá trị nghệ thuật và tư tưởng. Các bài thơ thể hiện tinh thần lạc quan, ý chí kiên cường và tình yêu thiên nhiên của tác giả.",
+      "img": "img_26.jpg",
+      "imgDetailed": "pic_26.jpg"
+    },
+    {
+      "id": "27",
+      "name": "Thơ Xuân Diệu",
+      "price": 95000,
+      "author": "Xuân Diệu",
+      "category": "Poetry",
+      "publisher": "NXB Văn Học",
+      "description": "Tuyển tập thơ tiêu biểu của Xuân Diệu với những vần thơ giàu cảm xúc về tình yêu, thiên nhiên và thời gian. Ngôn ngữ thơ tinh tế thể hiện khát vọng sống và tình yêu cuộc đời mãnh liệt.",
+      "img": "img_27.jpg",
+      "imgDetailed": "pic_27.jpg"
+    },
+    {
+      "id": "28",
+      "name": "Thơ Hàn Mặc Tử",
+      "price": 90000,
+      "author": "Hàn Mặc Tử",
+      "category": "Poetry",
+      "publisher": "NXB Văn Học",
+      "description": "Tuyển tập những bài thơ giàu hình ảnh và cảm xúc của Hàn Mặc Tử. Tác phẩm mang phong cách độc đáo, kết hợp giữa tình yêu thiên nhiên, nỗi nhớ và những suy tư về cuộc đời.",
+      "img": "img_28.jpg",
+      "imgDetailed": "pic_28.jpg"
     }
   ],
   "users": [

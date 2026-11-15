@@ -15,7 +15,7 @@ function renderDetailed() {
         .then(data => {
             var result = data.find(book => book.id == book_id)
             if (result) {
-                img.src = result.imgDetailed;
+                img.src = `img/img_detailed"${result.imgDetailed}"`;
                 title.innerText = result.name;
                 author.innerText = result.author;
                 price.innerText = `Giá tiền: ${result.price}`;

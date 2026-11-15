@@ -6,8 +6,8 @@
         "category": "Children's Literature",
         "publisher": "NXB Trẻ",
         "description": "Một chuyến hành trình trở về tuổi thơ qua những suy nghĩ ngây ngô, trò nghịch ngợm và những câu chuyện đáng nhớ của trẻ nhỏ. Tác phẩm gợi lại những kỷ niệm hồn nhiên, tình bạn trong sáng và cách nhìn thế giới đầy sáng tạo của tuổi thơ.",
-        "img": "./Images/Books/ve-di-tuoi-tho.jpg",
-        "imgDetailed": "./Images/Books/ve-di-tuoi-tho-detail.jpg"
+        "img": "img_1.jpg",
+        "imgDetailed": "pic_1.jpg"
     },
     {
         "id": "2",
@@ -17,8 +17,8 @@
         "category": "Children's Literature",
         "publisher": "NXB Trẻ",
         "description": "Câu chuyện kể về tuổi thơ của hai anh em Thiều và Tường tại một vùng quê bình dị. Tác phẩm khắc họa tình anh em, tình bạn, những trò chơi tuổi nhỏ và các bài học về lòng nhân ái, sự sẻ chia.",
-        "img": "./Images/Books/hoa-vang.jpg",
-        "imgDetailed": "./Images/Books/hoa-vang-detail.jpg"
+        "img": "img_2.jpg",
+        "imgDetailed": "pic_2.jpg"
     },
     {
         "id": "3",
@@ -28,19 +28,19 @@
         "category": "Children's Literature",
         "publisher": "NXB Trẻ",
         "description": "Câu chuyện cảm động về cậu bé Tèo với cách nhìn cuộc sống lạc quan và tâm hồn trong sáng. Cuốn sách truyền tải thông điệp về tình bạn, lòng tốt và niềm tin vào những điều tích cực trong cuộc sống.",
-        "img": "./Images/Books/lam-ban-voi-bau-troi.jpg",
-        "imgDetailed": "./Images/Books/lam-ban-voi-bau-troi-detail.jpg"
+        "img": "img_3.jpg",
+        "imgDetailed": "pic_3.jpg"
     },
     {
         "id": "4",
-        "name": "Kính Vạn Hoa",
-        "price": 150000,
+        "name": "Ngồi khóc trên cây",
+        "price": 78000,
         "author": "Nguyễn Nhật Ánh",
         "category": "Children's Literature",
         "publisher": "NXB Kim Đồng",
-        "description": "Bộ truyện dài kể về những cuộc phiêu lưu thú vị của Quý ròm, Tiểu Long và Hạnh. Mỗi câu chuyện đều mang đến những tình huống hài hước, những khám phá mới và bài học ý nghĩa về tình bạn.",
-        "img": "./Images/Books/kinh-van-hoa.jpg",
-        "imgDetailed": "./Images/Books/kinh-van-hoa-detail.jpg"
+        "description": "Câu chuyện mở đầu bằng kỳ nghỉ hè của những đứa trẻ mới lớn tại một ngôi làng ven sông. Tác phẩm xoay quanh tình cảm trong trẻo giữa cô bé Rùa và chàng sinh viên quê, cùng những trò chơi tuổi thơ, sự yêu thương và những rung động đầu đời. Qua câu chuyện giản dị, Nguyễn Nhật Ánh gửi gắm niềm tin vào những điều tốt đẹp trong cuộc sống.",
+        "img": "img_4.jpg",
+        "imgDetailed": "pic_4.jpg"
     },
     {
         "id": "5",
@@ -50,8 +50,8 @@
         "category": "Children's Literature",
         "publisher": "NXB Trẻ",
         "description": "Câu chuyện được kể qua góc nhìn của chú chó Bêtô, đưa người đọc khám phá cuộc sống gia đình và thế giới động vật qua những tình huống vui nhộn, đáng yêu và giàu ý nghĩa.",
-        "img": "./Images/Books/toi-la-beto.jpg",
-        "imgDetailed": "./Images/Books/toi-la-beto-detail.jpg"
+        "img": "img_5.jpg",
+        "imgDetailed": "pic_5.jpg"
     },
     {
         "id": "6",
@@ -61,8 +61,8 @@
         "category": "Children's Literature",
         "publisher": "NXB Trẻ",
         "description": "Một câu chuyện về trí tưởng tượng phong phú của trẻ em, nơi những điều bình thường có thể trở thành những cuộc phiêu lưu kỳ thú. Tác phẩm khuyến khích sự sáng tạo và tinh thần khám phá.",
-        "img": "./Images/Books/dao-mong-mo.jpg",
-        "imgDetailed": "./Images/Books/dao-mong-mo-detail.jpg"
+        "img": "img_6.jpg",
+        "imgDetailed": "pic_6.jpg"
     },
     {
         "id": "7",
@@ -72,8 +72,8 @@
         "category": "Children's Literature",
         "publisher": "NXB Trẻ",
         "description": "Những câu chuyện thú vị về cuộc sống của các chú chó trong một gia đình. Tác phẩm mang đến tiếng cười, những tình huống bất ngờ và thông điệp về tình yêu thương động vật.",
-        "img": "./Images/Books/con-cho-nho.jpg",
-        "imgDetailed": "./Images/Books/con-cho-nho-detail.jpg"
+        "img": "img_7.jpg",
+        "imgDetailed": "pic_7.jpg"
     },
     {
         "id": "8",
@@ -83,271 +83,139 @@
         "category": "Children's Literature",
         "publisher": "NXB Trẻ",
         "description": "Một câu chuyện hài hước và đáng yêu về thế giới các loài vật tại một vùng quê yên bình. Tác phẩm giúp người đọc cảm nhận vẻ đẹp của tình bạn, sự quan tâm và những niềm vui giản dị.",
-        "img": "./Images/Books/chuc-mot-ngay-tot-lanh.jpg",
-        "imgDetailed": "./Images/Books/chuc-mot-ngay-tot-lanh-detail.jpg"
+        "img": "img_8.jpg",
+        "imgDetailed": "pic_8.jpg"
     },
     {
         "id": "9",
-        "name": "Mắt Biếc",
-        "price": 85000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Câu chuyện tình cảm đầy hoài niệm về Ngạn và Hà Lan, bắt đầu từ những ký ức tuổi thơ tại một vùng quê yên bình. Tác phẩm khai thác tình yêu, sự trưởng thành và những cảm xúc khó quên trong cuộc đời mỗi người.",
-        "img": "./Images/Books/mat-biec.jpg",
-        "imgDetailed": "./Images/Books/mat-biec-detail.jpg"
-    },
-    {
-        "id": "10",
-        "name": "Cô Gái Đến Từ Hôm Qua",
-        "price": 85000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Câu chuyện đan xen giữa quá khứ và hiện tại, xoay quanh tình bạn và những rung động đầu đời của tuổi học trò. Với giọng văn dí dỏm và gần gũi, tác phẩm gợi lại nhiều kỷ niệm đẹp của thời thanh xuân.",
-        "img": "./Images/Books/co-gai-den-tu-hom-qua.jpg",
-        "imgDetailed": "./Images/Books/co-gai-den-tu-hom-qua-detail.jpg"
-    },
-    {
-        "id": "11",
-        "name": "Hạ Đỏ",
-        "price": 75000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Tác phẩm đưa người đọc đến với những ngày hè đầy nắng, nơi lưu giữ tình bạn, những rung động đầu đời và các kỷ niệm đáng nhớ của tuổi trẻ.",
-        "img": "./Images/Books/ha-do.jpg",
-        "imgDetailed": "./Images/Books/ha-do-detail.jpg"
-    },
-    {
-        "id": "12",
-        "name": "Ngồi Khóc Trên Cây",
-        "price": 95000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Một câu chuyện nhẹ nhàng về tình yêu, thiên nhiên và những cảm xúc trong trẻo của tuổi trẻ. Tác phẩm mang đến không gian làng quê yên bình cùng những suy ngẫm về sự chân thành và lòng nhân ái.",
-        "img": "./Images/Books/ngoi-khoc-tren-cay.jpg",
-        "imgDetailed": "./Images/Books/ngoi-khoc-tren-cay-detail.jpg"
-    },
-    {
-        "id": "13",
-        "name": "Ngày Xưa Có Một Chuyện Tình",
-        "price": 130000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Câu chuyện về tình bạn, tình yêu và những lựa chọn trong cuộc sống của những người trẻ. Tác phẩm khai thác những thay đổi trong cảm xúc và quá trình trưởng thành của các nhân vật.",
-        "img": "./Images/Books/ngay-xua-co-mot-chuyen-tinh.jpg",
-        "imgDetailed": "./Images/Books/ngay-xua-co-mot-chuyen-tinh-detail.jpg"
-    },
-    {
-        "id": "14",
-        "name": "Bảy Bước Tới Mùa Hè",
-        "price": 95000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Một câu chuyện về những ngày tháng tuổi học trò, tình bạn và những cảm xúc đầu đời. Tác phẩm mang đến không khí mùa hè vui tươi với nhiều kỷ niệm đáng nhớ.",
-        "img": "./Images/Books/bay-buoc-toi-mua-he.jpg",
-        "imgDetailed": "./Images/Books/bay-buoc-toi-mua-he-detail.jpg"
-    },
-    {
-        "id": "15",
-        "name": "Cây Chuối Non Đi Giày Xanh",
-        "price": 120000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Tác phẩm kể về tuổi thơ, tình bạn và những rung động đầu đời tại một vùng quê. Những câu chuyện giản dị giúp người đọc nhớ lại những năm tháng hồn nhiên và trong sáng.",
-        "img": "./Images/Books/cay-chuoi-non.jpg",
-        "imgDetailed": "./Images/Books/cay-chuoi-non-detail.jpg"
-    },
-    {
-        "id": "16",
-        "name": "Mùa Hè Không Tên",
-        "price": 115000,
-        "author": "Nguyễn Nhật Ánh",
-        "category": "Novel",
-        "publisher": "NXB Trẻ",
-        "description": "Một câu chuyện về ký ức, tình bạn và những đổi thay trong cuộc sống. Tác phẩm mang đến không khí hoài niệm về tuổi trẻ và những điều tưởng chừng bình thường nhưng luôn đáng trân trọng.",
-        "img": "./Images/Books/mua-he-khong-ten.jpg",
-        "imgDetailed": "./Images/Books/mua-he-khong-ten-detail.jpg"
-    },
-    {
-        "id": "17",
         "name": "Nhật Ký Trong Tù",
         "price": 80000,
         "author": "Hồ Chí Minh",
         "category": "Essays",
         "publisher": "NXB Chính trị Quốc gia Sự thật",
         "description": "Tập thơ ghi lại những suy ngẫm về cuộc sống, con người và tinh thần lạc quan trong hoàn cảnh khó khăn. Tác phẩm thể hiện phong thái ung dung, ý chí kiên cường và tình yêu thiên nhiên sâu sắc.",
-        "img": "./Images/Books/nhat-ky-trong-tu.jpg",
-        "imgDetailed": "./Images/Books/nhat-ky-trong-tu-detail.jpg"
+        "img": "img_18.jpg",
+        "imgDetailed": "pic_18.jpg"
     },
     {
-        "id": "18",
+        "id": "10",
         "name": "Đường Kách Mệnh",
         "price": 70000,
         "author": "Nguyễn Ái Quốc",
         "category": "Essays",
         "publisher": "NXB Chính trị Quốc gia Sự thật",
         "description": "Tác phẩm tập hợp những bài giảng và nội dung lý luận về cách mạng, tổ chức và vai trò của con người trong xã hội. Đây là tài liệu có giá trị lịch sử và tư tưởng trong lịch sử Việt Nam.",
-        "img": "./Images/Books/duong-kach-menh.jpg",
-        "imgDetailed": "./Images/Books/duong-kach-menh-detail.jpg"
+        "img": "img_10.jpg",
+        "imgDetailed": "pic_10.jpg"
     },
     {
-        "id": "19",
+        "id": "11",
         "name": "Đắc Nhân Tâm",
         "price": 86000,
         "author": "Dale Carnegie",
         "category": "Essays",
         "publisher": "NXB Tổng hợp TP.HCM",
         "description": "Cuốn sách chia sẻ những nguyên tắc giao tiếp và ứng xử trong cuộc sống. Thông qua các ví dụ gần gũi, tác giả gợi ý cách xây dựng mối quan hệ tốt đẹp, lắng nghe và thấu hiểu người khác.",
-        "img": "./Images/Books/dac-nhan-tam.jpg",
-        "imgDetailed": "./Images/Books/dac-nhan-tam-detail.jpg"
+        "img": "img_11.jpg",
+        "imgDetailed": "pic_11.jpg"
     },
     {
-        "id": "20",
+        "id": "12",
         "name": "Nhà Giả Kim",
         "price": 79000,
         "author": "Paulo Coelho",
         "category": "Essays",
         "publisher": "NXB Hội Nhà Văn",
         "description": "Một tác phẩm giàu tính triết lý kể về hành trình theo đuổi ước mơ và khám phá bản thân. Câu chuyện khuyến khích người đọc lắng nghe trái tim, kiên trì với mục tiêu và trân trọng hành trình của chính mình.",
-        "img": "./Images/Books/nha-gia-kim.jpg",
-        "imgDetailed": "./Images/Books/nha-gia-kim-detail.jpg"
+        "img": "img_12.jpg",
+        "imgDetailed": "pic_12.jpg"
     },
     {
-        "id": "21",
+        "id": "13",
         "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
         "price": 90000,
         "author": "Rosie Nguyễn",
         "category": "Essays",
         "publisher": "NXB Hội Nhà Văn",
         "description": "Cuốn sách chia sẻ những suy nghĩ về học tập, trải nghiệm và quá trình phát triển bản thân. Tác phẩm khuyến khích người trẻ chủ động khám phá thế giới, trau dồi kiến thức và sống có mục tiêu.",
-        "img": "./Images/Books/tuoi-tre-dang-gia-bao-nhieu.jpg",
-        "imgDetailed": "./Images/Books/tuoi-tre-dang-gia-bao-nhieu-detail.jpg"
+        "img": "img_13.jpg",
+        "imgDetailed": "pic_13.jpg"
     },
     {
-        "id": "22",
+        "id": "14",
         "name": "Cà Phê Cùng Tony",
         "price": 85000,
         "author": "Tony Buổi Sáng",
         "category": "Essays",
         "publisher": "NXB Trẻ",
         "description": "Tập hợp những câu chuyện và góc nhìn về học tập, công việc, thái độ sống và cách phát triển bản thân. Giọng văn gần gũi, hài hước giúp người đọc có thêm động lực thay đổi những thói quen hằng ngày.",
-        "img": "./Images/Books/ca-phe-cung-tony.jpg",
-        "imgDetailed": "./Images/Books/ca-phe-cung-tony-detail.jpg"
+        "img": "img_14.jpg",
+        "imgDetailed": "pic_14.jpg"
     },
     {
-        "id": "23",
+        "id": "15",
         "name": "Sapiens: Lược Sử Loài Người",
         "price": 180000,
         "author": "Yuval Noah Harari",
         "category": "Essays",
-        "publisher": "NXB Thế Giới",
+        "publisher": "NXB Tri thức",
         "description": "Tác phẩm đưa người đọc khám phá lịch sử phát triển của loài người từ thời tiền sử đến xã hội hiện đại. Cuốn sách kết hợp lịch sử, khoa học và góc nhìn xã hội để đặt ra nhiều câu hỏi thú vị về con người và nền văn minh.",
-        "img": "./Images/Books/sapiens.jpg",
-        "imgDetailed": "./Images/Books/sapiens-detail.jpg"
+        "img": "img_15.jpg",
+        "imgDetailed": "pic_15.jpg"
     },
     {
-        "id": "24",
+        "id": "16",
         "name": "Đi Tìm Lẽ Sống",
         "price": 95000,
         "author": "Viktor E. Frankl",
         "category": "Essays",
         "publisher": "NXB Trẻ",
         "description": "Tác phẩm chia sẻ những suy ngẫm sâu sắc về ý nghĩa cuộc sống và sức mạnh tinh thần của con người. Qua trải nghiệm cá nhân và góc nhìn tâm lý học, tác giả khuyến khích mỗi người tìm kiếm mục đích sống của riêng mình.",
-        "img": "./Images/Books/di-tim-le-song.jpg",
-        "imgDetailed": "./Images/Books/di-tim-le-song-detail.jpg"
+        "img": "img_16.jpg",
+        "imgDetailed": "pic_16.jpg"
     },
     {
-        "id": "25",
+        "id": "17",
         "name": "Truyện Kiều",
         "price": 75000,
         "author": "Nguyễn Du",
         "category": "Poetry",
-        "publisher": "NXB Văn Học",
+        "publisher": "NXB Trẻ",
         "description": "Kiệt tác văn học Việt Nam được viết bằng thể thơ lục bát, kể về cuộc đời và số phận của Thúy Kiều. Tác phẩm thể hiện giá trị nhân đạo sâu sắc, vẻ đẹp ngôn ngữ và nghệ thuật miêu tả tâm lý nhân vật.",
-        "img": "./Images/Books/truyen-kieu.jpg",
-        "imgDetailed": "./Images/Books/truyen-kieu-detail.jpg"
+        "img": "img_17.jpg",
+        "imgDetailed": "pic_17.jpg"
     },
     {
-        "id": "26",
+        "id": "18",
         "name": "Nhật Ký Trong Tù",
         "price": 80000,
         "author": "Hồ Chí Minh",
         "category": "Poetry",
         "publisher": "NXB Văn Học",
         "description": "Tập thơ chữ Hán gồm những bài thơ giàu giá trị nghệ thuật và tư tưởng. Các bài thơ thể hiện tinh thần lạc quan, ý chí kiên cường và tình yêu thiên nhiên của tác giả.",
-        "img": "./Images/Books/nhat-ky-trong-tu.jpg",
-        "imgDetailed": "./Images/Books/nhat-ky-trong-tu-detail.jpg"
+        "img": "img_18.jpg",
+        "imgDetailed": "pic_18.jpg"
     },
     {
-        "id": "27",
+        "id": "19",
         "name": "Thơ Xuân Diệu",
         "price": 95000,
         "author": "Xuân Diệu",
         "category": "Poetry",
         "publisher": "NXB Văn Học",
         "description": "Tuyển tập thơ tiêu biểu của Xuân Diệu với những vần thơ giàu cảm xúc về tình yêu, thiên nhiên và thời gian. Ngôn ngữ thơ tinh tế thể hiện khát vọng sống và tình yêu cuộc đời mãnh liệt.",
-        "img": "./Images/Books/tho-xuan-dieu.jpg",
-        "imgDetailed": "./Images/Books/tho-xuan-dieu-detail.jpg"
+        "img": "img_19.jpg",
+        "imgDetailed": "pic_19.jpg"
     },
     {
-        "id": "28",
+        "id": "20",
         "name": "Thơ Hàn Mặc Tử",
         "price": 90000,
         "author": "Hàn Mặc Tử",
         "category": "Poetry",
         "publisher": "NXB Văn Học",
         "description": "Tuyển tập những bài thơ giàu hình ảnh và cảm xúc của Hàn Mặc Tử. Tác phẩm mang phong cách độc đáo, kết hợp giữa tình yêu thiên nhiên, nỗi nhớ và những suy tư về cuộc đời.",
-        "img": "./Images/Books/tho-han-mac-tu.jpg",
-        "imgDetailed": "./Images/Books/tho-han-mac-tu-detail.jpg"
-    },
-    {
-        "id": "29",
-        "name": "Lửa Thiêng",
-        "price": 85000,
-        "author": "Huy Cận",
-        "category": "Poetry",
-        "publisher": "NXB Văn Học",
-        "description": "Tập thơ tiêu biểu của Huy Cận, nổi bật với những hình ảnh thiên nhiên rộng lớn và cảm xúc suy tư về con người, vũ trụ. Tác phẩm mang vẻ đẹp cổ điển và chiều sâu triết lý.",
-        "img": "./Images/Books/lua-thieng.jpg",
-        "imgDetailed": "./Images/Books/lua-thieng-detail.jpg"
-    },
-    {
-        "id": "30",
-        "name": "Từ Ấy",
-        "price": 75000,
-        "author": "Tố Hữu",
-        "category": "Poetry",
-        "publisher": "NXB Văn Học",
-        "description": "Tập thơ ghi lại những cảm xúc và suy nghĩ của tác giả trong giai đoạn đầu sáng tác. Những bài thơ thể hiện niềm tin, lý tưởng, tình yêu con người và khát vọng hướng đến một cuộc sống tốt đẹp.",
-        "img": "./Images/Books/tu-ay.jpg",
-        "imgDetailed": "./Images/Books/tu-ay-detail.jpg"
-    },
-    {
-        "id": "31",
-        "name": "Góc Sân Và Khoảng Trời",
-        "price": 70000,
-        "author": "Trần Đăng Khoa",
-        "category": "Poetry",
-        "publisher": "NXB Kim Đồng",
-        "description": "Tập thơ gắn liền với tuổi thơ, thiên nhiên và cuộc sống làng quê Việt Nam. Những hình ảnh giản dị được thể hiện qua ngôn ngữ trong sáng, giàu trí tưởng tượng và cảm xúc.",
-        "img": "./Images/Books/goc-san-va-khoang-troi.jpg",
-        "imgDetailed": "./Images/Books/goc-san-va-khoang-troi-detail.jpg"
-    },
-    {
-        "id": "32",
-        "name": "Ánh Trăng",
-        "price": 65000,
-        "author": "Nguyễn Duy",
-        "category": "Poetry",
-        "publisher": "NXB Văn Học",
-        "description": "Tác phẩm thơ nổi tiếng gợi nhắc về ký ức, quá khứ và lòng biết ơn. Hình ảnh ánh trăng trở thành biểu tượng cho những điều thân thuộc mà con người đôi khi vô tình lãng quên trong cuộc sống hiện đại.",
-        "img": "./Images/Books/anh-trang.jpg",
-        "imgDetailed": "./Images/Books/anh-trang-detail.jpg"
+        "img": "img_20.jpg",
+        "imgDetailed": "pic_20.jpg"
     }
 ]

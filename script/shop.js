@@ -1,12 +1,48 @@
 var bookList = document.getElementById("book_list");
+var btn_cate_all = document.getElementById("btn_cate_all")
+var btn_cate_1 = document.getElementById("btn_cate_1");
+var btn_cate_2 = document.getElementById("btn_cate_2");
+var btn_cate_3 = document.getElementById("btn_cate_3");
 var url = "./LocalServer/mock/data/products.json"
+
+var list = []
+
+function LocTheoCategories(name) {
+    var book_updated;
+
+    if (name === "All") {
+        book_updated = list;
+    } else {
+        book_updated = list.filter(book =>
+            book.category === name
+        );
+    }
+    creatBookCard(book_updated)
+
+}
+btn_cate_all.addEventListener("click", function() {
+    LocTheoCategories("All");
+});
+btn_cate_1.addEventListener("click", function() {
+    LocTheoCategories("Children's Literature");
+});
+
+btn_cate_2.addEventListener("click", function() {
+    LocTheoCategories("Essays");
+});
+
+btn_cate_3.addEventListener("click", function() {
+    LocTheoCategories("Poetry");
+});
+
 
 function getBookData(link) {
     fetch(link)
         .then(res => res.json())
         .then(data => {
             // console.log(data);
-            creatBookCard(data)
+            list = data
+            creatBookCard(list)
         })
         .catch(error => {
             alert("Error")
@@ -22,7 +58,7 @@ function creatBookCard(books) {
         list_inner += `
         <div class="col-sm-6 col-md-4 col-lg-3 my-2">
                     <div class="card h-100 pro_card">
-                        <img src=${book.img} alt="loading" class="card-img-top">
+                        <img src="img/img_card/${book.img}" alt="loading" class="card-img-top">
                         <div class="card-body d-flex flex-column">
                             <span class="badge rounded-pill mb-3 align-self-start">
                                 ${book.category}

@@ -28,7 +28,11 @@
     text-align: center;
 }
 
-.btn3 {
+#description {
+    margin-bottom: 50px;
+}
+
+.btn2 {
     padding: 25px 10px 10px 10px;
     width: 250px;
     height: 75px;
@@ -41,7 +45,7 @@
     text-align: center;
 }
 
-.btn2 {
+.btn3 {
     padding: 10px;
     background-color: #78AE48;
     text-decoration: none;
@@ -50,11 +54,11 @@
     border-radius: 4px;
 }
 
-.btn2:hover {
+.btn3:hover {
     background-color: #5f8c3a;
 }
 
-.btn2:active {
+.btn3:active {
     background-color: #47662b;
 }
 
@@ -66,11 +70,11 @@
     background-color: #1a5aa3;
 }
 
-.btn3:hover {
+.btn2:hover {
     background: rgba(230, 140, 50, 1)
 }
 
-.btn3:active {
+.btn2:active {
     background: rgba(200, 120, 40, 1)
 }
 
