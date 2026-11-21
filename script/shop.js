@@ -7,10 +7,21 @@ var url = "./LocalServer/mock/data/products.json"
 
 var list = []
 
+function cho_noi_bat(btn) {
+
+    var buttons = document.querySelectorAll(".category");
+
+    buttons.forEach(btn => {
+        btn.classList.remove("active");
+    });
+
+    btn.classList.add("active");
+}
+
 function LocTheoCategories(name) {
     var book_updated;
 
-    if (name === "All") {
+    if (name === "Tất cả sách") {
         book_updated = list;
     } else {
         book_updated = list.filter(book =>
@@ -21,18 +32,22 @@ function LocTheoCategories(name) {
 
 }
 btn_cate_all.addEventListener("click", function() {
-    LocTheoCategories("All");
+    LocTheoCategories("Tất cả sách");
+    cho_noi_bat(this)
 });
 btn_cate_1.addEventListener("click", function() {
-    LocTheoCategories("Children's Literature");
+    LocTheoCategories("Văn học thiếu nhi");
+    cho_noi_bat(this)
 });
 
 btn_cate_2.addEventListener("click", function() {
-    LocTheoCategories("Essays");
+    LocTheoCategories("Tản văn");
+    cho_noi_bat(this)
 });
 
 btn_cate_3.addEventListener("click", function() {
-    LocTheoCategories("Poetry");
+    LocTheoCategories("Thơ");
+    cho_noi_bat(this)
 });
 
 

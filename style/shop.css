@@ -37,6 +37,7 @@ h2.featured-title {
 }
 
 .category {
+    font-family: 'Playfair Display', serif !important;
     display: inline-block;
     padding: 10px 20px;
     border: 1px solid #E7E0D4;
@@ -83,6 +84,7 @@ h2.featured-title {
 }
 
 .pro_card .badge {
+    font-family: 'Playfair Display', serif !important;
     background-color: #F5F1E8 !important;
     color: #782E35 !important;
     font-size: 12px;

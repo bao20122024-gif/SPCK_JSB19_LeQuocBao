@@ -3,219 +3,219 @@
         "name": "Cho Tôi Xin Một Vé Đi Tuổi Thơ",
         "price": 90000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Trẻ",
         "description": "Một chuyến hành trình trở về tuổi thơ qua những suy nghĩ ngây ngô, trò nghịch ngợm và những câu chuyện đáng nhớ của trẻ nhỏ. Tác phẩm gợi lại những kỷ niệm hồn nhiên, tình bạn trong sáng và cách nhìn thế giới đầy sáng tạo của tuổi thơ.",
         "img": "img_1.jpg",
-        "imgDetailed": "pic_1.jpg"
+        "imgDetailed": "img_1.jpg"
     },
     {
         "id": "2",
         "name": "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
         "price": 120000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Trẻ",
         "description": "Câu chuyện kể về tuổi thơ của hai anh em Thiều và Tường tại một vùng quê bình dị. Tác phẩm khắc họa tình anh em, tình bạn, những trò chơi tuổi nhỏ và các bài học về lòng nhân ái, sự sẻ chia.",
         "img": "img_2.jpg",
-        "imgDetailed": "pic_2.jpg"
+        "imgDetailed": "img_2.jpg"
     },
     {
         "id": "3",
         "name": "Làm Bạn Với Bầu Trời",
         "price": 110000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Trẻ",
         "description": "Câu chuyện cảm động về cậu bé Tèo với cách nhìn cuộc sống lạc quan và tâm hồn trong sáng. Cuốn sách truyền tải thông điệp về tình bạn, lòng tốt và niềm tin vào những điều tích cực trong cuộc sống.",
         "img": "img_3.jpg",
-        "imgDetailed": "pic_3.jpg"
+        "imgDetailed": "img_3.jpg"
     },
     {
         "id": "4",
         "name": "Ngồi khóc trên cây",
         "price": 78000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Kim Đồng",
         "description": "Câu chuyện mở đầu bằng kỳ nghỉ hè của những đứa trẻ mới lớn tại một ngôi làng ven sông. Tác phẩm xoay quanh tình cảm trong trẻo giữa cô bé Rùa và chàng sinh viên quê, cùng những trò chơi tuổi thơ, sự yêu thương và những rung động đầu đời. Qua câu chuyện giản dị, Nguyễn Nhật Ánh gửi gắm niềm tin vào những điều tốt đẹp trong cuộc sống.",
         "img": "img_4.jpg",
-        "imgDetailed": "pic_4.jpg"
+        "imgDetailed": "img_4.jpg"
     },
     {
         "id": "5",
         "name": "Tôi Là Bêtô",
         "price": 90000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Trẻ",
         "description": "Câu chuyện được kể qua góc nhìn của chú chó Bêtô, đưa người đọc khám phá cuộc sống gia đình và thế giới động vật qua những tình huống vui nhộn, đáng yêu và giàu ý nghĩa.",
         "img": "img_5.jpg",
-        "imgDetailed": "pic_5.jpg"
+        "imgDetailed": "img_5.jpg"
     },
     {
         "id": "6",
         "name": "Đảo Mộng Mơ",
         "price": 85000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Trẻ",
         "description": "Một câu chuyện về trí tưởng tượng phong phú của trẻ em, nơi những điều bình thường có thể trở thành những cuộc phiêu lưu kỳ thú. Tác phẩm khuyến khích sự sáng tạo và tinh thần khám phá.",
         "img": "img_6.jpg",
-        "imgDetailed": "pic_6.jpg"
+        "imgDetailed": "img_6.jpg"
     },
     {
         "id": "7",
         "name": "Con Chó Nhỏ Mang Giỏ Hoa Hồng",
         "price": 95000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Trẻ",
         "description": "Những câu chuyện thú vị về cuộc sống của các chú chó trong một gia đình. Tác phẩm mang đến tiếng cười, những tình huống bất ngờ và thông điệp về tình yêu thương động vật.",
         "img": "img_7.jpg",
-        "imgDetailed": "pic_7.jpg"
+        "imgDetailed": "img_7.jpg"
     },
     {
         "id": "8",
         "name": "Chúc Một Ngày Tốt Lành",
         "price": 100000,
         "author": "Nguyễn Nhật Ánh",
-        "category": "Children's Literature",
+        "category": "Văn học thiếu nhi",
         "publisher": "NXB Trẻ",
         "description": "Một câu chuyện hài hước và đáng yêu về thế giới các loài vật tại một vùng quê yên bình. Tác phẩm giúp người đọc cảm nhận vẻ đẹp của tình bạn, sự quan tâm và những niềm vui giản dị.",
         "img": "img_8.jpg",
-        "imgDetailed": "pic_8.jpg"
+        "imgDetailed": "img_8.jpg"
     },
     {
         "id": "9",
         "name": "Nhật Ký Trong Tù",
         "price": 80000,
         "author": "Hồ Chí Minh",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Chính trị Quốc gia Sự thật",
         "description": "Tập thơ ghi lại những suy ngẫm về cuộc sống, con người và tinh thần lạc quan trong hoàn cảnh khó khăn. Tác phẩm thể hiện phong thái ung dung, ý chí kiên cường và tình yêu thiên nhiên sâu sắc.",
         "img": "img_18.jpg",
-        "imgDetailed": "pic_18.jpg"
+        "imgDetailed": "img_18.jpg"
     },
     {
         "id": "10",
         "name": "Đường Kách Mệnh",
         "price": 70000,
         "author": "Nguyễn Ái Quốc",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Chính trị Quốc gia Sự thật",
         "description": "Tác phẩm tập hợp những bài giảng và nội dung lý luận về cách mạng, tổ chức và vai trò của con người trong xã hội. Đây là tài liệu có giá trị lịch sử và tư tưởng trong lịch sử Việt Nam.",
         "img": "img_10.jpg",
-        "imgDetailed": "pic_10.jpg"
+        "imgDetailed": "img_10.jpg"
     },
     {
         "id": "11",
         "name": "Đắc Nhân Tâm",
         "price": 86000,
         "author": "Dale Carnegie",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Tổng hợp TP.HCM",
         "description": "Cuốn sách chia sẻ những nguyên tắc giao tiếp và ứng xử trong cuộc sống. Thông qua các ví dụ gần gũi, tác giả gợi ý cách xây dựng mối quan hệ tốt đẹp, lắng nghe và thấu hiểu người khác.",
         "img": "img_11.jpg",
-        "imgDetailed": "pic_11.jpg"
+        "imgDetailed": "img_11.jpg"
     },
     {
         "id": "12",
         "name": "Nhà Giả Kim",
         "price": 79000,
         "author": "Paulo Coelho",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Hội Nhà Văn",
         "description": "Một tác phẩm giàu tính triết lý kể về hành trình theo đuổi ước mơ và khám phá bản thân. Câu chuyện khuyến khích người đọc lắng nghe trái tim, kiên trì với mục tiêu và trân trọng hành trình của chính mình.",
         "img": "img_12.jpg",
-        "imgDetailed": "pic_12.jpg"
+        "imgDetailed": "img_12.jpg"
     },
     {
         "id": "13",
         "name": "Tuổi Trẻ Đáng Giá Bao Nhiêu",
         "price": 90000,
         "author": "Rosie Nguyễn",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Hội Nhà Văn",
         "description": "Cuốn sách chia sẻ những suy nghĩ về học tập, trải nghiệm và quá trình phát triển bản thân. Tác phẩm khuyến khích người trẻ chủ động khám phá thế giới, trau dồi kiến thức và sống có mục tiêu.",
         "img": "img_13.jpg",
-        "imgDetailed": "pic_13.jpg"
+        "imgDetailed": "img_13.jpg"
     },
     {
         "id": "14",
         "name": "Cà Phê Cùng Tony",
         "price": 85000,
         "author": "Tony Buổi Sáng",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Trẻ",
         "description": "Tập hợp những câu chuyện và góc nhìn về học tập, công việc, thái độ sống và cách phát triển bản thân. Giọng văn gần gũi, hài hước giúp người đọc có thêm động lực thay đổi những thói quen hằng ngày.",
         "img": "img_14.jpg",
-        "imgDetailed": "pic_14.jpg"
+        "imgDetailed": "img_14.jpg"
     },
     {
         "id": "15",
         "name": "Sapiens: Lược Sử Loài Người",
         "price": 180000,
         "author": "Yuval Noah Harari",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Tri thức",
         "description": "Tác phẩm đưa người đọc khám phá lịch sử phát triển của loài người từ thời tiền sử đến xã hội hiện đại. Cuốn sách kết hợp lịch sử, khoa học và góc nhìn xã hội để đặt ra nhiều câu hỏi thú vị về con người và nền văn minh.",
         "img": "img_15.jpg",
-        "imgDetailed": "pic_15.jpg"
+        "imgDetailed": "img_15.jpg"
     },
     {
         "id": "16",
         "name": "Đi Tìm Lẽ Sống",
         "price": 95000,
         "author": "Viktor E. Frankl",
-        "category": "Essays",
+        "category": "Tản văn",
         "publisher": "NXB Trẻ",
         "description": "Tác phẩm chia sẻ những suy ngẫm sâu sắc về ý nghĩa cuộc sống và sức mạnh tinh thần của con người. Qua trải nghiệm cá nhân và góc nhìn tâm lý học, tác giả khuyến khích mỗi người tìm kiếm mục đích sống của riêng mình.",
         "img": "img_16.jpg",
-        "imgDetailed": "pic_16.jpg"
+        "imgDetailed": "img_16.jpg"
     },
     {
         "id": "17",
         "name": "Truyện Kiều",
         "price": 75000,
         "author": "Nguyễn Du",
-        "category": "Poetry",
+        "category": "Thơ",
         "publisher": "NXB Trẻ",
         "description": "Kiệt tác văn học Việt Nam được viết bằng thể thơ lục bát, kể về cuộc đời và số phận của Thúy Kiều. Tác phẩm thể hiện giá trị nhân đạo sâu sắc, vẻ đẹp ngôn ngữ và nghệ thuật miêu tả tâm lý nhân vật.",
         "img": "img_17.jpg",
-        "imgDetailed": "pic_17.jpg"
+        "imgDetailed": "img_17.jpg"
     },
     {
         "id": "18",
         "name": "Nhật Ký Trong Tù",
         "price": 80000,
         "author": "Hồ Chí Minh",
-        "category": "Poetry",
+        "category": "Thơ",
         "publisher": "NXB Văn Học",
         "description": "Tập thơ chữ Hán gồm những bài thơ giàu giá trị nghệ thuật và tư tưởng. Các bài thơ thể hiện tinh thần lạc quan, ý chí kiên cường và tình yêu thiên nhiên của tác giả.",
         "img": "img_18.jpg",
-        "imgDetailed": "pic_18.jpg"
+        "imgDetailed": "img_18.jpg"
     },
     {
         "id": "19",
         "name": "Thơ Xuân Diệu",
         "price": 95000,
         "author": "Xuân Diệu",
-        "category": "Poetry",
+        "category": "Thơ",
         "publisher": "NXB Văn Học",
         "description": "Tuyển tập thơ tiêu biểu của Xuân Diệu với những vần thơ giàu cảm xúc về tình yêu, thiên nhiên và thời gian. Ngôn ngữ thơ tinh tế thể hiện khát vọng sống và tình yêu cuộc đời mãnh liệt.",
         "img": "img_19.jpg",
-        "imgDetailed": "pic_19.jpg"
+        "imgDetailed": "img_19.jpg"
     },
     {
         "id": "20",
         "name": "Thơ Hàn Mặc Tử",
         "price": 90000,
         "author": "Hàn Mặc Tử",
-        "category": "Poetry",
+        "category": "Thơ",
         "publisher": "NXB Văn Học",
         "description": "Tuyển tập những bài thơ giàu hình ảnh và cảm xúc của Hàn Mặc Tử. Tác phẩm mang phong cách độc đáo, kết hợp giữa tình yêu thiên nhiên, nỗi nhớ và những suy tư về cuộc đời.",
         "img": "img_20.jpg",
-        "imgDetailed": "pic_20.jpg"
+        "imgDetailed": "img_20.jpg"
     }
 ]

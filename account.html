@@ -45,10 +45,38 @@
             </div>
         </div>
     </nav>
-    <section>
-        <div>
-            <button id="button_log_out" class="btn btn-danger">Log out</button>
+    <section class="container mt-4">
+
+        <!-- User Profile -->
+        <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="rounded-circle bg-light d-flex justify-content-center align-items-center" style="width: 80px; height: 80px;">
+                <i class="fa-regular fa-user fs-3"></i>
+            </div>
+
+            <div>
+                <h5 class="mb-1" id="username"></h5>
+                <p class="text-muted mb-1" id="gmail"></p>
+                <span class="badge rounded-pill bg-success-subtle text-success">
+                    Book Lover
+                </span>
+            </div>
         </div>
+
+        <hr>
+        <div class="mb-4">
+            <h2>Xin chào</h2>
+            <p>Chào mừng bạn quay trở lại GSTR.</p>
+        </div>
+
+        <div class="mb-4">
+            <button id="button_log_out" class="btn btn-danger">
+                Log out
+            </button>
+        </div>
+        <hr>
+        <h2>Danh sách yêu thích</h2>
+        <div class="mt-4" id="booked_list"></div>
+
     </section>
 
     <footer class="text-center py-3 mt-5 bg-black">
