@@ -15,9 +15,12 @@ sign_in_form.addEventListener("submit", function(e) {
         }
     });
     if (isLogin === null) {
-        alert("Email or password is incorrect, pleasae try again")
+        showMessage("Email hoặc mật khẩu không đúng, vui lòng thử lại", 'warning')
         return
     }
     localStorage.setItem("login_user", JSON.stringify(isLogin));
+    showMessage(`Chào mừng trở lại`, 'success')
+
     window.location.href = './index.html'
 })
+var toast_list = document.getElementById("toast_container");

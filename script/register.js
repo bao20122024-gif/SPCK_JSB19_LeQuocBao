@@ -9,15 +9,15 @@ re_form.addEventListener("submit", function(e) {
     var check = document.getElementById("check_box")
 
     if (username === "" || email === "" || crPass === "" || cPass === "" || !check.checked) {
-        alert("Missing information")
+        showMessage("Thiếu thông tin =, vui lòng thử lại", 'warning')
         return
     }
     if (crPass.length < 6) {
-        alert("Password must be atleast 6 characters");
+        showMessage("Mật khẩu phải có ít nhất 6 kí tự", 'warning')
         return;
     }
     if (crPass !== cPass) {
-        alert("Password doesn't match, try again")
+        showMessage("Mật khẩu không khớp, vui lòng thử lại", 'warning')
         return
     }
     var users = localStorage.getItem("users")
@@ -45,6 +45,6 @@ re_form.addEventListener("submit", function(e) {
         arr_users.push(new_users);
         localStorage.setItem('users', JSON.stringify(arr_users));
     }
-    alert("Tài khoản " + email + " đã được đăng ký thành công");
+    showMessage("Tài khoản " + email + " đã được đăng ký thành công", 'success')
     window.location.href = "./log_in.html";
 })

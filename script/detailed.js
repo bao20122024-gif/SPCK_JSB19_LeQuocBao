@@ -61,6 +61,11 @@ btn_back.addEventListener("click", function() {
 btn_favo.addEventListener("click", function() {
     var query = new URLSearchParams(location.search);
     var book_id = query.get("book_id");
+    var info = JSON.parse(login)
+    if (info === null) {
+        alert("Cần đăng nhập tài khoản")
+        return
+    }
     fetch(url)
         .then(res => res.json())
         .then(data => {
@@ -69,7 +74,7 @@ btn_favo.addEventListener("click", function() {
                 return
             }
             var favorite_books = JSON.parse(
-                localStorage.getItem("f_b")
+                localStorage.getItem("f_b_" + info.Username)
             ) || [];
             var index = favorite_books.findIndex(
                 book => book.Id == book_id
@@ -95,7 +100,43 @@ btn_favo.addEventListener("click", function() {
                 icon.classList.replace("fa-solid", "fa-regular");
             }
             localStorage.setItem(uni_que_key, JSON.stringify(favorite_books));
-
-
         });
 });
+btn_buy.addEventListener("click", function() {
+    var query = new URLSearchParams(location.search);
+    var book_id = query.get("book_id");
+    var info = JSON.parse(login)
+    if (info === null) {
+        alert("Cần đăng nhập tài khoản")
+        return
+    }
+    fetch(url)
+        .then(res => res.json())
+        .then(data => {
+            var result = data.find(book => book.id == book_id);
+            if (!result) {
+                return
+            }
+            var bought_books = JSON.parse(
+                localStorage.getItem("b_b")
+            ) || [];
+            var index = bought_books.findIndex(
+                book => book.Id == book_id
+            );
+            if (index === -1) {
+                var info_b_b = {
+                    Id: result.id,
+                    Name: result.name,
+                    Price: result.price,
+                    Author: result.author,
+                    Category: result.category,
+                    Img: result.img
+                };
+                bought_books.push(info_b_b);
+                var info = JSON.parse(login)
+                var uni_que_key = "b_b_" + info.Username
+            }
+            localStorage.setItem(uni_que_key, JSON.stringify(bought_books));
+        });
+    showMessage("Mua hàng thành công!", 'success')
+})
