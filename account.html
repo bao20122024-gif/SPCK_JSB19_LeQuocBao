@@ -7,87 +7,133 @@
     <title>GSTR-Contact us</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="./style/general.css">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="./style/account.css">
+    <script src=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js ">
     </script>
-    <script src="./script/auth.js" defer></script>
-    <script src="./script/account.js" defer></script>
-    <script src="https://kit.fontawesome.com/b47a1c1ea4.js" crossorigin="anonymous">
+    <script src="./script/auth.js " defer></script>
+    <script src="./script/account.js " defer></script>
+    <script src="https://kit.fontawesome.com/b47a1c1ea4.js " crossorigin="anonymous ">
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sedgwick+Ave&display=swap" rel="stylesheet">
+    <link rel="preconnect " href="https://fonts.googleapis.com ">
+    <link rel="preconnect " href="https://fonts.gstatic.com " crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sedgwick+Ave&display=swap " rel="stylesheet ">
 </head>
 
 <body>
     <nav class="navbar navbar-expand-lg ">
-        <div class="container">
-            <a class="navbar-brand rounded-pill" href="./index.html">
-                <img src="./img/logo.png" alt="gstr" width="120" height="auto">
+        <div class="container ">
+            <a class="navbar-brand rounded-pill " href="./index.html ">
+                <img src="./img/logo.png " alt="gstr " width="120 " height="auto ">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler " type="button " data-bs-toggle="collapse " data-bs-target="#navbarNav " aria-controls="navbarNav " aria-expanded="false " aria-label="Toggle navigation ">
+        <span class="navbar-toggler-icon "></span>
       </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link" href="./index.html">Home</a>
+            <div class="collapse navbar-collapse justify-content-end " id="navbarNav ">
+                <ul class="navbar-nav ">
+                    <li class="nav-item ">
+                        <a class="nav-link " href="./index.html ">Home</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="./shop.html">Books</a>
+                    <li class="nav-item ">
+                        <a class="nav-link " href="./shop.html ">Books</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="./contact.html">Contact</a>
+                    <li class="nav-item ">
+                        <a class="nav-link " href="./contact.html ">Contact</a>
                     </li>
-                    <li class="nav-item">
-                        <a class="nav-link" id="a_l_link" aria-current="page" href="./log_in.html">Log in</a>
+                    <li class="nav-item ">
+                        <a class="nav-link " id="a_l_link" aria-current="page " href="./log_in.html ">Log in</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
-    <section class="container mt-4">
-
-        <!-- User Profile -->
-        <div class="d-flex align-items-center gap-3 mb-4">
-            <div class="rounded-circle bg-light d-flex justify-content-center align-items-center" style="width: 80px; height: 80px;">
-                <i class="fa-regular fa-user fs-3"></i>
+    <section class="container mt-4 ">
+        <div class="d-flex align-items-center gap-3 mb-4 ">
+            <div class="rounded-circle bg-light d-flex justify-content-center align-items-center " style="width: 80px; height: 80px; ">
+                <i class="fa-regular fa-user fs-3 "></i>
             </div>
 
             <div>
-                <h5 class="mb-1" id="username"></h5>
-                <p class="text-muted mb-1" id="gmail"></p>
-                <span class="badge rounded-pill bg-success-subtle text-success">
+                <h5 class="mb-1 " id="username"></h5>
+                <p class="text-muted mb-1 " id="gmail"></p>
+                <span class="badge rounded-pill bg-success-subtle text-success ">
                     Book Lover
                 </span>
             </div>
         </div>
 
         <hr>
-        <div class="mb-4">
+        <div class="mb-4 ">
             <h2>Xin chào</h2>
             <p>Chào mừng bạn quay trở lại GSTR.</p>
         </div>
 
-        <div class="mb-4">
-            <button id="button_log_out" class="btn btn-danger">
+        <div class="mb-4 ">
+            <button id="button_log_out" class="btn btn-danger ">
                 Log out
             </button>
         </div>
         <hr>
         <h2>Danh sách yêu thích</h2>
-        <div class="mt-4" id="booked_list"></div>
-
+        <div class="row mt-4 " id="favo_list"></div>
+        <hr>
+        <h2>Danh sách đã mua</h2>
+        <div class="row mt-4 " id="bought_list"></div>
     </section>
 
-    <footer class="text-center py-3 mt-5 bg-black">
-        <div class="container_footer" style="color:white">
-            <p>&copy; 2026 GSTR.com</p>
-            <p>Contact at:</p>
-            <p>
-                <a href="bao20122024@gmail.com">Gmail</a>
-            </p>
+    <footer class="footer">
+        <div class="container_footer">
+            <div class="row gy-4">
+                <div class="col-md-4">
+                    <h3 class="footer-logo">
+                        <i class="fa-solid fa-book-open"></i> BOOKSTORE
+                    </h3>
+                    <p>
+                        Your favorite books, your favorite stories. Discover and explore thousands of interesting books.
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./shop.html">Books</a></li>
+                        <li><a href="./account.html">My Account</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i> bao20122024@gmail.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i> 0123 456 789
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i> Ho Chi Minh City, Vietnam
+                    </p>
+                </div>
+
+            </div>
+
+            <hr>
+            <div>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+
+                <div class="copyright">
+                    <p>© 2026 BOOKSTORE. All rights reserved.</p>
+                </div>
+            </div>
+
+
+
         </div>
-    </footer>
 </body>
 
 </html>

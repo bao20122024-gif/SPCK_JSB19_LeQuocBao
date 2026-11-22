@@ -106,14 +106,19 @@ button:hover {
     box-shadow: 0 10px 30px rgba(33, 30, 26, 0.07);
 }
 
-footer.bg-black {
-    background-color: #211E1A !important;
-    padding: 35px 0 !important;
-    margin-top: 0 !important;
+.footer {
+    background-color: #211E1A;
+    padding: 35px 0;
+    margin-top: 50px;
 }
 
 .container_footer {
     color: #FFFFFF;
+}
+
+.container_footer h5 {
+    color: #FFFFFF;
+    margin-bottom: 20px;
 }
 
 .container_footer p {
@@ -130,4 +135,26 @@ footer.bg-black {
 
 .container_footer a:hover {
     color: #FFFFFF;
+}
+
+.footer_bottom {
+    border-top: 1px solid #51473D;
+    margin-top: 25px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.container_footer>.row {
+    padding-left: 40px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.copyright {
+    text-align: center;
 }

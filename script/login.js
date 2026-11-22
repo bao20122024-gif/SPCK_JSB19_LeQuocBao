@@ -19,6 +19,5 @@ sign_in_form.addEventListener("submit", function(e) {
         return
     }
     localStorage.setItem("login_user", JSON.stringify(isLogin));
-    // showToast("Login successful!", "success");
     window.location.href = './index.html'
 })

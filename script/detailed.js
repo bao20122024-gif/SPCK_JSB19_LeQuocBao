@@ -6,15 +6,16 @@ var description = document.getElementById("description");
 var img = document.getElementById("img");
 var btn_buy = document.getElementById("btn_buy");
 var btn_back = document.getElementById("btn_back");
+var btn_favo = document.getElementById("favorite_btn")
+var url = "./LocalServer/mock/data/products.json"
+var login = localStorage.getItem("login_user")
+
 //-------------------------------------------------------
-btn_back.addEventListener("click", function() {
-    window.location.href = './shop.html'
-})
 
 function renderDetailed() {
     var query = new URLSearchParams(location.search);
     var book_id = query.get("book_id")
-    var url = "./LocalServer/mock/data/products.json"
+
     fetch(url)
         .then(res => res.json())
         .then(data => {
@@ -26,7 +27,75 @@ function renderDetailed() {
                 price.innerText = `Giá tiền: ${result.price}`;
                 description.innerText = result.description
                 type.innerText = `Thể loại: ${result.category}`
+                check()
             }
         })
 }
+
+function check() {
+    var query = new URLSearchParams(location.search);
+    var book_id = query.get("book_id");
+    var favorite_books = JSON.parse(
+        localStorage.getItem("f_b")
+    ) || [];
+    var isFavorite = false;
+    for (var i = 0; i < favorite_books.length; i++) {
+        if (favorite_books[i].Id == book_id) {
+            isFavorite = true;
+            break;
+        }
+    }
+    var icon = btn_favo.querySelector("i");
+    if (isFavorite) {
+        btn_favo.classList.add("active");
+        icon.classList.replace("fa-regular", "fa-solid");
+    } else {
+        btn_favo.classList.remove("active");
+        icon.classList.replace("fa-solid", "fa-regular");
+    }
+}
 renderDetailed()
+btn_back.addEventListener("click", function() {
+    window.location.href = "./shop.html"
+})
+btn_favo.addEventListener("click", function() {
+    var query = new URLSearchParams(location.search);
+    var book_id = query.get("book_id");
+    fetch(url)
+        .then(res => res.json())
+        .then(data => {
+            var result = data.find(book => book.id == book_id);
+            if (!result) {
+                return
+            }
+            var favorite_books = JSON.parse(
+                localStorage.getItem("f_b")
+            ) || [];
+            var index = favorite_books.findIndex(
+                book => book.Id == book_id
+            );
+            var icon = this.querySelector("i");
+            if (index === -1) {
+                var info_f_b = {
+                    Id: result.id,
+                    Name: result.name,
+                    Price: result.price,
+                    Author: result.author,
+                    Category: result.category,
+                    Img: result.img
+                };
+                favorite_books.push(info_f_b);
+                this.classList.add("active");
+                icon.classList.replace("fa-regular", "fa-solid");
+                var info = JSON.parse(login)
+                var uni_que_key = "f_b_" + info.Username
+            } else {
+                favorite_books.splice(index, 1);
+                this.classList.remove("active");
+                icon.classList.replace("fa-solid", "fa-regular");
+            }
+            localStorage.setItem(uni_que_key, JSON.stringify(favorite_books));
+
+
+        });
+});
