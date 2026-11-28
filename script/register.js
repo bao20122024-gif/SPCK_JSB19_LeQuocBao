@@ -9,15 +9,15 @@ re_form.addEventListener("submit", function(e) {
     var check = document.getElementById("check_box")
 
     if (username === "" || email === "" || crPass === "" || cPass === "" || !check.checked) {
-        showMessage("Thiếu thông tin =, vui lòng thử lại", 'warning')
+        showMessage("Thiếu thông tin , vui lòng thử lại", 'error')
         return
     }
     if (crPass.length < 6) {
-        showMessage("Mật khẩu phải có ít nhất 6 kí tự", 'warning')
+        showMessage("Mật khẩu phải có ít nhất 6 kí tự", 'error')
         return;
     }
     if (crPass !== cPass) {
-        showMessage("Mật khẩu không khớp, vui lòng thử lại", 'warning')
+        showMessage("Mật khẩu không khớp, vui lòng thử lại", 'error')
         return
     }
     var users = localStorage.getItem("users")
